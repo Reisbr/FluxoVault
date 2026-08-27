@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<!-- saved from url=(0253)https://adcbbd60-30a3-4216-9478-250498f0415c.frame.claudeusercontent.com/_f/1787857574-f677/?__frame_t=IxoEusDv5y_tNc-xR9LyYzlh.37d64278-9680-4697-a3da-96a392bd985a.9129e831-fa6d-4576-832b-ccf2d40b06f6.1787861714&__frame_v=manifest.825c40b5dd711494.json -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!-- frame-runtime --><!--<base href="/_f/1787857574-f677/">--><base href="."><script>window.__FRAME_PREAMBLE={"v":1,"capabilities":{"artifact":"artifact.Cg566fpb.js","assets":"assets.8Gk803W0.js","comments":"comments.GLuHR3zP.js","db":"db.CRhVHzSt.js","downloads":"downloads.C3GSvEDP.js","embed":"embed.CxGAyc-v.js","mcp":"mcp.Bvma3qD7.js","network":"network.B5UA9Su4.js","permissions":"permissions.BNySkLV5.js","room":"room.BMMoe2BY.js","sample":"sample.BW2Uysoh.js","self":"artifact.Cg566fpb.js","user":"user.BpKav-Rf.js"},"transforms":"_transforms.CQm3TZ9K.js","comments":"_comments.DELvYLUh.js","translate":"_translate.5HCW4BJh.js"}</script><script>(function(){"use strict";var J=["light","dark","system"],Q=/^[A-Za-z0-9_-]{1,64}$/,H=/^[a-zA-Z_:][a-zA-Z0-9_:.-]{0,127}$/,ee=new Set(["class","hidden","value","checked"]);function te(e){const t=e.toLowerCase();return t.startsWith("data-")||t.startsWith("aria-")||ee.has(t)}var Me="http://www.w3.org/1999/xhtml",re="http://www.w3.org/2000/svg",ne=new Set(["script","style","iframe","noscript","noframes","noembed","xmp","plaintext","template","title","textarea","object","embed"]),oe=new Set(["script","style"]);function se(e){const t=e.localName.toLowerCase();return e.namespaceURI==="http://www.w3.org/1999/xhtml"?!ne.has(t):e.namespaceURI===re?!oe.has(t):!1}var ae=new Set(["html","head","body","frameset"]);function ie(e){return e.namespaceURI==="http://www.w3.org/1999/xhtml"&&ae.has(e.localName)}function ce(e){if(e===null||typeof e!="object")return!1;const t=e;if(typeof t.target!="string"||!Q.test(t.target)||t.text!==void 0&&typeof t.text!="string")return!1;if(t.attrsSet!==void 0){if(t.attrsSet===null||typeof t.attrsSet!="object")return!1;for(const[r,n]of Object.entries(t.attrsSet))if(!H.test(r)||typeof n!="string")return!1}if(t.attrsRemoved!==void 0){if(!Array.isArray(t.attrsRemoved))return!1;for(const r of t.attrsRemoved)if(typeof r!="string"||!H.test(r))return!1}return!0}function le(e,t){if(e===null||typeof e!="object")return!1;const{seq:r,elements:n}=e;if(typeof r!="number"||!Number.isSafeInteger(r)||!Array.isArray(n)||n.length===0||n.length>64)return!1;for(let s=0;s<n.length;s++)if(!t(n[s]))return!1;return!0}function ue(e){return e===null||typeof e!="object"?!1:le(e.__frame_patch,ce)}function fe(e){if(e===null||typeof e!="object")return!1;const t=e.__frame_init;return t!==null&&typeof t=="object"}function pe(e){return e!==null&&typeof e=="object"&&e.__frame_size_poke===!0}function de(e){if(e===null||typeof e!="object")return!1;const t=e.__frame_theme;if(t===null||typeof t!="object")return!1;const r=t.theme;return typeof r=="string"&&J.includes(r)}var A=/^[\w.-]+\.js$/;function me(e,t,r){return r?"inert":typeof t=="string"&&A.test(t)?e?[t]:"inert":e?"inert":"framed"}function he(){return{post(e,t){parent.postMessage(e,t)},on(e){const t=r=>{r.source===parent&&e(r.data,r.origin)};return addEventListener("message",t),()=>removeEventListener("message",t)}}}function _e(){return{post:()=>{},on:()=>()=>{}}}var O="__frame_scroll",ve=150,ye=310,we=160,be=3e4;function Ee(){let e=0,t=!1,r=!1,n=!1,s=0,a=null;const l=i=>{try{sessionStorage.setItem(O,JSON.stringify({y:i}))}catch{}},d=()=>{if(clearTimeout(e),a===null)return;const i=a;a=null,l(i)},v=()=>{if(t){t=!1;return}r=!0,a=scrollY,clearTimeout(e),e=setTimeout(d,ve)};try{addEventListener("scroll",v,{passive:!0}),addEventListener("pagehide",d)}catch{}const y=()=>{let i;try{i=sessionStorage.getItem(O)}catch{return null}if(i===null)return null;let m;try{m=JSON.parse(i)}catch{m=null}const u=m?.y;if(!(typeof u=="number"&&Number.isFinite(u)&&u>=0)){try{sessionStorage.removeItem(O)}catch{}return null}return u};let S=!1;const h=i=>{try{const m=scrollY;scrollTo({top:i,left:0,behavior:"instant"}),s=i,n=!0,clearTimeout(e),a=null,l(i);const u=scrollY;u!==m&&(t=!0),u!==i&&!S&&(S=!0,addEventListener("load",()=>{try{if(scrollY===u){const k=y();h(k!==null?k:s)}}catch{}},{once:!0}))}catch{}},w=()=>{try{return!!location.hash}catch{return!0}};let o=!1;const f=()=>{try{if(o||innerWidth>ye||innerHeight>we)return;o=!0;const i=Date.now(),m=()=>{try{removeEventListener("resize",m)}catch{}if(Date.now()-i>be||r||w())return;const u=y();h(u!==null?u:s)};addEventListener("resize",m)}catch{}};let _=!1,b=!1;return{restore(){if(_||(_=!0,w()))return;const i=y();i!==null&&(h(i),f())},promoted(){if(b||(b=!0,w()))return;const i=y();i!==null?(h(i),f()):n&&h(s)}}}function ge(e,t,r,n){let s=null;try{s=window.trustedTypes?.createPolicy("frame-runtime",{createScriptURL:v=>v})??null}catch{}const a=window.Worker,l=a?.prototype,d=Object.freeze({Worker:a,workerOn:l?.addEventListener,workerPost:l?.postMessage,workerTerminate:l?.terminate,fetch:window.fetch.bind(window),preventDefault:Event.prototype.preventDefault,policy:s,origins:t});r(e).then(v=>v?.bootTopLevel?v.bootTopLevel(d,n):n.settle()).catch(()=>n.settle())}var Oe="modulepreload",Ce=function(e){return"/"+e},je={},Ae=function(t,r,n){let s=Promise.resolve();function a(l){const d=new Event("vite:preloadError",{cancelable:!0});if(d.payload=l,window.dispatchEvent(d),!d.defaultPrevented)throw l}return s.then(l=>{for(const d of l||[])d.status==="rejected"&&a(d.reason);return t().catch(a)})},Re=window===top,q=Object.getOwnPropertyDescriptor(window,"claude"),T=me(Re,window.__FRAME_PREAMBLE?.topLevel,q?.writable===!1),C=typeof T=="object"&&T[0],p=C?_e():he();(function(){const e=Object.defineProperty,t=globalThis,r=["RTCPeerConnection","webkitRTCPeerConnection","RTCDataChannel","RTCIceCandidate","RTCSessionDescription","RTCRtpSender","RTCRtpReceiver"];let n=0;for(let s=0;s<r.length;s++){const a=r[s];try{e(t,a,{value:void 0,writable:!1,configurable:!1})}catch{try{delete t[a]}catch{}try{e(t,a,{value:void 0,writable:!1,configurable:!0})}catch{}}typeof t[a]=="function"&&n++}if(n&&T==="framed")try{p.post({__frame_rtc_lockdown_failed:n},"*")}catch{}})();var Se=1e4,W=Object.freeze([...window.__FRAME_PREAMBLE?.origins??["https://claude.ai","https://preview.claude.ai"]]);function $(e){for(const t of W)if(t.endsWith(":*"))try{const r=new URL(e);if(`${r.protocol}//${r.hostname}:*`===t)return!0}catch{}else if(e===t)return!0;return!1}var L=Object.freeze({...window.__FRAME_PREAMBLE?.capabilities}),j=window.__FRAME_PREAMBLE?.transforms,N=window.__FRAME_PREAMBLE?.comments,I=window.__FRAME_PREAMBLE?.translate;function R(e){return Ae(()=>import("/_runtime/"+e),void 0)}function K(e,t){return{contract:e.contract,changes:new Set(e.changes??[]),flags:new Set(e.flags??[]),capabilities:e.capabilities??{},capBudgets:e.capBudgets??{},transforms:new Map,shellOrigin:t,mount:D,pipe:()=>({wrap:(r,n)=>(...s)=>{try{return n(...s)}catch(a){return Promise.reject(a)}}})}}var P=null,E=null;function Y(e,t,r){try{Object.defineProperty(e,t,{value:r,writable:!1,configurable:!1,enumerable:!0})}catch{try{Object.defineProperty(e,t,{value:r,writable:!1,configurable:!0,enumerable:!0})}catch{}}}var B=!1;function ke(e,t){const r=[];for(const n of e.elements){const s=document.querySelector(`[data-id="${n.target}"]`);if(!s){p.post({__frame_patch_miss:{seq:e.seq}},t);return}if([...Object.keys(n.attrsSet??{}),...n.attrsRemoved??[]].some(a=>!te(a))){p.post({__frame_patch_miss:{seq:e.seq}},t);return}if(n.text!==void 0&&(!se(s)||ie(s))){p.post({__frame_patch_miss:{seq:e.seq}},t);return}for(const[a,l]of Object.entries(n.attrsSet??{}))if(!G(s,a)){try{s.setAttribute(a,l)}catch{}X(s,a,l)}for(const a of n.attrsRemoved??[])G(s,a)||(s.removeAttribute(a),X(s,a,null));typeof n.text=="string"&&(s.textContent=n.text),r.push(n.target)}try{document.dispatchEvent(new CustomEvent("claude:edit",{detail:{seq:e.seq,targets:r}}))}catch{}}function X(e,t,r){if(!(e instanceof HTMLInputElement))return;const n=t.toLowerCase();n==="checked"?e.checked=r!==null:n==="value"&&e.type!=="file"&&(e.value=r??"")}function G(e,t){const r=t.toLowerCase(),n=e;return r==="data-id"||(r==="value"||r==="checked")&&(n.__artifactSecret===!0||/^(password|hidden|file)$/.test(n.type??"")||/(^|\s)(cc-|one-time-code|current-password|new-password)/i.test(`${e.getAttribute("autocomplete")??""} ${n.autocomplete??""}`))}function V(e){const t=document.documentElement;e==="light"||e==="dark"?(t.dataset.theme=e,t.style.colorScheme=e,B=!0):B&&(delete t.dataset.theme,t.style.colorScheme="",B=!1)}var M=new Map;function Te(){let e;const t={u:new Promise(r=>{e=r}),r:r=>{t.done=!0,e(r)},done:!1,nulled:!1};return t}function U(){for(const e of M.values())e.done||(e.nulled=!0,e.r(null))}var Le=Object.freeze(Object.assign(Object.create(null),{call:Function.prototype.call,apply:Function.prototype.apply,bind:Function.prototype.bind})),D=(e,t)=>{const r=M.get(e);if(!r||r.done){r?.nulled&&E&&p.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:e}},E);return}const n=typeof t=="function"?Object.setPrototypeOf(t,Le):Object.assign(Object.create(null),t);typeof n.then=="function"&&delete n.then,r.r(Object.freeze(n))};function Z(){const e=q?.value??{};Y(window,"claude",e);for(const t of Object.keys(L)){if(e[t]!==void 0){Y(e,t,e[t]);continue}M.set(t,Te())}if(e.use===void 0){const t=r=>{if(typeof r!="string"||!Object.hasOwn(L,r))return Promise.resolve(null);const n=M.get(r);return n?n.u:Promise.resolve(e[r]??null)};try{Object.defineProperty(e,"use",{value:t,writable:!0,configurable:!0,enumerable:!1})}catch{}}}if(T==="framed"){const e=j&&A.test(j)?R(j).catch(()=>{}):Promise.resolve(void 0),t=o=>{if(o.type==="auxclick"&&o.button!==1)return;const f=o.target,_=f&&f.closest?f.closest("a[href],area[href]"):null;if(!_)return;const b=_.getAttribute("href");if(!b)return;let i;try{i=new URL(b,document.baseURI)}catch{return}if((i.protocol==="http:"||i.protocol==="https:")&&i.origin!==location.origin){o.preventDefault();const m=(_.getAttribute("target")??"").toLowerCase(),u=o.type==="auxclick"||o.metaKey||o.ctrlKey||o.shiftKey||o.altKey||!["","_self","_top","_parent"].includes(m);p.post({__frame_nav:!0,url:i.href,newTab:u},"*")}};addEventListener("click",t,!0),addEventListener("auxclick",t,!0);const r={},n=o=>{o.isTrusted&&(r.pointer=!0)},s=o=>{o.isTrusted&&(r.click=!0)};addEventListener("pointermove",n,{capture:!0,passive:!0}),addEventListener("click",s,{capture:!0,passive:!0}),e.then(o=>{o?.wireNav&&(o.wireNav(),removeEventListener("click",t,!0),removeEventListener("auxclick",t,!0),removeEventListener("pointermove",n,!0),removeEventListener("click",s,!0),o.wireEngagement?.(r))});let a=null;try{a=Ee()}catch{}Z();let l=null,d=null,v=0;const y=p.on((o,f)=>{$(f)&&fe(o)&&(l=o.__frame_init,E=f,y(),clearTimeout(v),d?.())});p.post({__frame_connect:!0},"*");const S=new Promise(o=>{d=o,v=setTimeout(()=>{y(),o()},Se)}),h=document.readyState==="loading"?new Promise(o=>document.addEventListener("DOMContentLoaded",()=>o(),{once:!0})):Promise.resolve();h.then(()=>{try{a?.restore()}catch{}});const w={cb:null};p.on((o,f)=>{if($(f)&&pe(o)){try{a?.promoted()}catch{}w.cb?.()}}),S.then(async()=>{if(!l||!E){U();return}V(l.theme);const o=E;let f=!1,_=!1;p.on((c,x)=>{if(x!==o)return;de(c)&&V(c.__frame_theme.theme),ue(c)&&ke(c.__frame_patch,o);const g=c?.__fc_mode;g&&typeof g=="object"&&!f&&N&&A.test(N)&&(f=!0,R(N).then(z=>z.install?.(o,g.on===!0)).catch(()=>{}));const F=c?.__ft_cmd;F&&typeof F=="object"&&!_&&I&&A.test(I)&&(_=!0,R(I).then(z=>z.install?.(o,F)).catch(()=>{}))});const b=Object.keys(l.capabilities??{}).filter(c=>Object.hasOwn(L,c)).map(c=>[c,L[c]]).filter(c=>typeof c[1]=="string"&&A.test(c[1])),i=await Promise.allSettled(b.map(([,c])=>R(c))),m=await e,u=E;if(m?.buildBoot||p.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:"_transforms"}},u),m?.buildBoot)try{P=m.buildBoot(l,m.TRANSFORMS??{},{shellOrigin:u,mount:D},c=>p.post({__frame_cap_telemetry:c},u))}catch{p.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:"_transforms"}},u),P=K(l,u)}else P=K(l,u);const k=c=>p.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:c}},u),Pe=P;i.forEach((c,x)=>{const g=b[x][0];if(c.status!=="fulfilled"){k(g);return}try{c.value?.install?.(Pe)}catch{k(g)}}),U(),await h,p.post({__frame_ready:!0},E),e.then(c=>c?.installSizeReporter?.(u,w))})}else C&&(Z(),ge(C,W,R,{settle:U,mount:D}))})();</script><!-- /frame-runtime --><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body data-new-gr-c-s-check-loaded="14.1324.0" data-gr-ext-installed="">
+<title>Fluxo do Vault EmpRex</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./css2" rel="stylesheet">
+
+<style>
+  :root{
+    --bg: #eff1f5;
+    --surface: #ffffff;
+    --ink: #111111;
+    --muted: #6b6b6b;
+    --muted-soft: #a3a3a3;
+    --line: #dfe2e7;
+    --yellow: #ecfb3e;
+    --yellow-tint: rgba(236,251,62,0.18);
+    --purple: #b49aff;
+    --purple-tint: rgba(180,154,255,0.16);
+    --badge-text: #111111;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg: #0f0f10;
+      --surface: #1b1b1d;
+      --ink: #f2f2f0;
+      --muted: #a8a8a8;
+      --muted-soft: #707070;
+      --line: #2d2d2f;
+      --yellow: #ecfb3e;
+      --yellow-tint: rgba(236,251,62,0.13);
+      --purple: #c3aeff;
+      --purple-tint: rgba(195,174,255,0.16);
+      --badge-text: #111111;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg: #0f0f10;
+    --surface: #1b1b1d;
+    --ink: #f2f2f0;
+    --muted: #a8a8a8;
+    --muted-soft: #707070;
+    --line: #2d2d2f;
+    --yellow: #ecfb3e;
+    --yellow-tint: rgba(236,251,62,0.13);
+    --purple: #c3aeff;
+    --purple-tint: rgba(195,174,255,0.16);
+    --badge-text: #111111;
+  }
+
+  *{ box-sizing: border-box; }
+  body{
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page{
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 56px 32px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .eyebrow{
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 10px;
+  }
+  h1{
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(28px, 4vw, 38px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    margin: 0 0 14px;
+    color: var(--ink);
+  }
+  .subtitle{
+    max-width: 74ch;
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: var(--muted);
+    margin: 0;
+  }
+  .subtitle b{ color: var(--ink); font-weight: 600; }
+
+  figure{ margin: 0; }
+  .diagram-frame{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 8px 8px 4px;
+    overflow-x: auto;
+  }
+  svg{ display: block; width: 100%; height: auto; min-width: 700px; }
+
+  figcaption{
+    margin-top: 14px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 80ch;
+  }
+
+  .legend{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+  .legend-col h2{
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 500;
+    margin: 0 0 12px;
+    color: var(--muted);
+  }
+  .legend-list{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .legend-list li{
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .legend-num{
+    flex: none;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    font-weight: 600;
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--badge-text);
+    transform: translateY(2px);
+  }
+  .legend-num.y{ background: var(--yellow); }
+  .legend-num.p{ background: var(--purple); }
+  .legend-num.n{ background: var(--bg); border: 1px solid var(--line); color: var(--muted); }
+
+  .recurring{
+    border-top: 1px solid var(--line);
+    padding-top: 20px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--muted);
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+  }
+  .recurring b{ color: var(--ink); }
+  .recurring .icon{ flex: none; font-size: 15px; transform: translateY(1px); }
+
+  .facts{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+  }
+  .chip{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px 14px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    min-width: 132px;
+  }
+  .chip .label{
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted-soft);
+  }
+  .chip .value{
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+  }
+
+  .swatches{
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .swatches span{ display:inline-flex; align-items:center; gap:6px; }
+  .dot{ width:10px; height:10px; border-radius:50%; display:inline-block; }
+  .dot.y{ background: var(--yellow); }
+  .dot.p{ background: var(--purple); }
+  .dot.n{ background: var(--surface); border:1px solid var(--line); }
+
+  footer{
+    font-size: 12.5px;
+    color: var(--muted-soft);
+  }
+
+  @media (max-width: 620px){
+    .legend{ grid-template-columns: 1fr; }
+  }
+</style>
+
+<div class="page">
+  <header>
+    <p class="eyebrow">Parfin · Rayls · AmFi</p>
+    <h1>Fluxo do vault EmpRex</h1>
+    <p class="subtitle">O investidor entra e sai sempre pela <b>rede Rayls</b> (on-chain), depositando em <b>USDr ou USDC</b> (a definir) e recebendo <b>Shares do Vault Rayls</b>. A única perna off-chain é a ponte <b>Rayls ↔ AmFi via Pix</b> — com FX interno feito pela Rayls nas duas direções. Do lado da AmFi, a operação acontece na <b>Polygon</b>: o Vault EmpRex emite as Shares direto para a carteira da Rayls.</p>
+    <div class="swatches" style="margin-top:16px;">
+      <span><i class="dot y"></i>rede Rayls · on-chain</span>
+      <span><i class="dot n"></i>off-chain · Pix (FX interno)</span>
+      <span><i class="dot p"></i>Polygon · on-chain</span>
+    </div>
+  </header>
+
+  <figure>
+    <div class="diagram-frame">
+      <svg viewBox="0 0 1050 500" role="img" aria-label="Diagrama do fluxo: o investidor deposita USDr ou USDC na rede Rayls e recebe Shares do Vault Rayls; a Rayls faz FX e envia via Pix para a AmFi; a AmFi converte e investe no Vault EmpRex na Polygon, que emite Shares para a carteira da Rayls na Polygon. Na volta, o vault amortiza ou resgata pagando a AmFi, que repassa via Pix para a Rayls, que faz o FX e paga o investidor final. Diariamente, o preço da Share do Vault EmpRex em reais é convertido por FX e atualiza o preço da Share do Vault Rayls em dólar.">
+
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+            <polygon points="0,0 10,5 0,10" fill="var(--muted)"></polygon>
+          </marker>
+          <marker id="arrowDashed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <polygon points="0,0 10,5 0,10" fill="var(--muted-soft)"></polygon>
+          </marker>
+        </defs>
+
+        <style>
+          text{ font-family: "IBM Plex Sans", sans-serif; fill: var(--ink); }
+          .mono{ font-family: "IBM Plex Mono", monospace; }
+          .lane{ stroke: var(--muted); stroke-width: 1.75; fill: none; }
+          .stub{ stroke: var(--muted-soft); stroke-width: 1.25; fill: none; opacity: 0.75; }
+          .sync{ stroke: var(--muted-soft); stroke-width: 1.5; fill: none; stroke-dasharray: 4 4; }
+          .seg-label{ font-size: 11.5px; fill: var(--muted); text-anchor: middle; }
+          .badge-num{ font-family: "IBM Plex Mono", monospace; font-size: 10px; font-weight: 600; text-anchor: middle; dominant-baseline: middle; }
+          .zone-label{ font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: 0.08em; text-anchor: middle; }
+          .box{ fill: var(--surface); stroke: var(--line); stroke-width: 1.4; }
+          .box-title{ font-size: 15px; font-weight: 600; text-anchor: middle; fill: var(--ink); }
+          .box-role{ font-size: 10.5px; text-anchor: middle; fill: var(--muted); }
+        </style>
+
+        <!-- zones -->
+        <rect x="10" y="55" width="470" height="405" rx="10" fill="var(--yellow-tint)"></rect>
+        <rect x="540" y="55" width="500" height="405" rx="10" fill="var(--purple-tint)"></rect>
+        <line x1="460" y1="55" x2="460" y2="460" stroke="var(--line)" stroke-width="1.25" stroke-dasharray="3 5"></line>
+        <line x1="540" y1="55" x2="540" y2="460" stroke="var(--line)" stroke-width="1.25" stroke-dasharray="3 5"></line>
+
+        <text x="245" y="76" class="zone-label" fill="#6b6b00">REDE RAYLS · ON-CHAIN</text>
+        <text x="750" y="76" class="zone-label" fill="#5b3fc4">POLYGON · ON-CHAIN</text>
+        <text x="500" y="270" class="zone-label" fill="var(--muted)" transform="rotate(-90 500 270)">OFF-CHAIN · PIX</text>
+
+        <!-- top lane (ida / investimento) -->
+        <line x1="110" y1="140" x2="370" y2="140" class="lane" marker-end="url(#arrow)"></line>
+        <line x1="370" y1="140" x2="630" y2="140" class="lane" marker-end="url(#arrow)"></line>
+        <line x1="630" y1="140" x2="870" y2="140" class="lane" marker-end="url(#arrow)"></line>
+
+        <!-- bottom lane (volta / resgate) -->
+        <line x1="870" y1="360" x2="630" y2="360" class="lane" marker-end="url(#arrow)"></line>
+        <line x1="630" y1="360" x2="370" y2="360" class="lane" marker-end="url(#arrow)"></line>
+        <line x1="370" y1="360" x2="110" y2="360" class="lane" marker-end="url(#arrow)"></line>
+
+        <!-- stubs boxes <-> lanes -->
+        <line x1="110" y1="140" x2="110" y2="205" class="stub"></line>
+        <line x1="370" y1="140" x2="370" y2="205" class="stub"></line>
+        <line x1="630" y1="140" x2="630" y2="205" class="stub"></line>
+        <line x1="870" y1="140" x2="870" y2="205" class="stub"></line>
+
+        <line x1="110" y1="275" x2="110" y2="360" class="stub"></line>
+        <line x1="370" y1="275" x2="370" y2="360" class="stub"></line>
+        <line x1="630" y1="275" x2="630" y2="360" class="stub"></line>
+        <line x1="870" y1="275" x2="870" y2="360" class="stub"></line>
+
+        <!-- top labels + badges -->
+        <text x="240" y="118" class="seg-label">deposita USDr/USDC → recebe Shares</text>
+        <circle cx="240" cy="140" r="9" fill="var(--yellow)"></circle>
+        <text x="240" y="141" class="badge-num" fill="var(--badge-text)">1</text>
+
+        <text x="500" y="118" class="seg-label">FX (USDr→BRL) + Pix</text>
+        <circle cx="500" cy="140" r="9" fill="var(--surface)" stroke="var(--muted)" stroke-width="1.3"></circle>
+        <text x="500" y="141" class="badge-num" fill="var(--muted)">2</text>
+
+        <text x="750" y="118" class="seg-label">converte e investe no Vault EmpRex</text>
+        <circle cx="750" cy="140" r="9" fill="var(--purple)"></circle>
+        <text x="750" y="141" class="badge-num" fill="var(--badge-text)">3</text>
+
+        <!-- bottom labels + badges -->
+        <text x="750" y="383" class="seg-label">amortiza/resgata → paga BRL à AmFi</text>
+        <circle cx="750" cy="360" r="9" fill="var(--purple)"></circle>
+        <text x="750" y="361" class="badge-num" fill="var(--badge-text)">5</text>
+
+        <text x="500" y="383" class="seg-label">repassa via Pix</text>
+        <circle cx="500" cy="360" r="9" fill="var(--surface)" stroke="var(--muted)" stroke-width="1.3"></circle>
+        <text x="500" y="361" class="badge-num" fill="var(--muted)">6</text>
+
+        <text x="240" y="383" class="seg-label">FX (BRL→USDr) → paga investidor</text>
+        <circle cx="240" cy="360" r="9" fill="var(--yellow)"></circle>
+        <text x="240" y="361" class="badge-num" fill="var(--badge-text)">7</text>
+
+        <!-- step 4: vault emite shares para carteira da Rayls (Polygon) -->
+        <text x="1000" y="222" class="seg-label" style="font-size:10.5px;">emite Shares</text>
+        <line x1="958" y1="240" x2="985" y2="240" class="lane" marker-end="url(#arrow)"></line>
+        <circle cx="1000" cy="240" r="9" fill="var(--purple)"></circle>
+        <text x="1000" y="241" class="badge-num" fill="var(--badge-text)">4</text>
+        <text x="1000" y="263" class="seg-label" style="font-size:9.5px;">carteira Rayls</text>
+        <text x="1000" y="275" class="seg-label" style="font-size:9.5px;">(Polygon)</text>
+
+        <!-- recurring: daily price sync -->
+        <line x1="810" y1="275" x2="810" y2="420" class="sync"></line>
+        <line x1="420" y1="275" x2="420" y2="420" class="sync"></line>
+        <line x1="810" y1="420" x2="420" y2="420" class="sync" marker-end="url(#arrowDashed)"></line>
+        <text x="615" y="440" class="seg-label" style="font-size:10px;">↻ diário — preço (Polygon, BRL) → FX → preço (Rayls, USD)</text>
+
+        <!-- entity boxes -->
+        <rect x="25" y="205" width="170" height="70" rx="12" class="box"></rect>
+        <rect x="25" y="205" width="170" height="4" rx="2" fill="var(--yellow)"></rect>
+        <text x="110" y="234" class="box-title">Investidor</text>
+        <text x="110" y="253" class="box-role">on-chain · rede Rayls</text>
+
+        <rect x="285" y="205" width="170" height="70" rx="12" class="box"></rect>
+        <rect x="285" y="205" width="170" height="4" rx="2" fill="var(--yellow)"></rect>
+        <text x="370" y="234" class="box-title">Rayls</text>
+        <text x="370" y="253" class="box-role">Vault (rede Rayls) · FX · Pix</text>
+
+        <rect x="545" y="205" width="170" height="70" rx="12" class="box"></rect>
+        <rect x="545" y="205" width="170" height="4" rx="2" fill="var(--purple)"></rect>
+        <text x="630" y="234" class="box-title">AmFi</text>
+        <text x="630" y="253" class="box-role">operadora · Polygon</text>
+
+        <rect x="785" y="205" width="170" height="70" rx="12" class="box"></rect>
+        <rect x="785" y="205" width="170" height="4" rx="2" fill="var(--purple)"></rect>
+        <text x="870" y="234" class="box-title">Vault EmpRex</text>
+        <text x="870" y="253" class="box-role">Polygon · originadora</text>
+
+      </svg>
+    </div>
+    <figcaption><b>Ida:</b> o investidor deposita USDr/USDC na rede Rayls e recebe Shares do Vault Rayls (①); a Rayls faz FX e envia via Pix para a AmFi (②); a AmFi converte e investe no Vault EmpRex, na Polygon (③), que emite Shares direto para a carteira da Rayls (④). <b>Volta:</b> o Vault EmpRex amortiza/resgata e paga a AmFi (⑤), que repassa via Pix para a Rayls (⑥), que faz o FX e paga o investidor final (⑦). O único trecho fora de qualquer blockchain é a ponte Rayls↔AmFi via Pix.</figcaption>
+  </figure>
+
+  <div class="legend">
+    <div class="legend-col">
+      <h2>Ida — investimento</h2>
+      <ul class="legend-list">
+        <li><span class="legend-num y">1</span> Investidor deposita USDr/USDC no Vault Rayls (rede Rayls) e recebe Shares.</li>
+        <li><span class="legend-num n">2</span> Rayls converte USDr→BRL (FX interno) e envia via Pix para a conta da AmFi.</li>
+        <li><span class="legend-num p">3</span> AmFi converte e investe no Vault EmpRex, na Polygon.</li>
+        <li><span class="legend-num p">4</span> Vault EmpRex emite Shares direto para a carteira da Rayls (ainda na Polygon).</li>
+      </ul>
+    </div>
+    <div class="legend-col">
+      <h2>Volta — resgate / amortização</h2>
+      <ul class="legend-list">
+        <li><span class="legend-num p">5</span> Vault EmpRex amortiza/resgata as Shares e paga em BRL para a AmFi.</li>
+        <li><span class="legend-num n">6</span> AmFi repassa os recursos via Pix para a Rayls.</li>
+        <li><span class="legend-num y">7</span> Rayls converte BRL→USDr (FX interno) e paga o investidor final.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="recurring">
+    <span class="icon">↻</span>
+    <span><b>Recorrente (diário):</b> o preço da Share do Vault EmpRex (Polygon, em BRL) atualiza o preço da Share do Vault Rayls (em USD) — a Rayls faz o FX BRL→USD a cada atualização.</span>
+  </div>
+
+  <div class="facts">
+    <div class="chip"><span class="label">Depósito investidor</span><span class="value">USDr / USDC*</span></div>
+    <div class="chip"><span class="label">APY indicativo</span><span class="value">18–20%</span></div>
+    <div class="chip"><span class="label">Lock proposto</span><span class="value">3 meses</span></div>
+    <div class="chip"><span class="label">Atualização de preço</span><span class="value">1x / dia</span></div>
+    <div class="chip"><span class="label">KYC (1º lote)</span><span class="value">dispensado</span></div>
+    <div class="chip"><span class="label">Unbonding</span><span class="value">~15 dias</span></div>
+  </div>
+
+</div>
+
+</body><grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"><template shadowrootmode="open"><style>
+      div.grammarly-desktop-integration {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select:none;
+        user-select:none;
+      }
+
+      div.grammarly-desktop-integration:before {
+        content: attr(data-content);
+      }
+    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>
